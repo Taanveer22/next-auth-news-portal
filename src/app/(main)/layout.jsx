@@ -1,10 +1,15 @@
 import { Header } from '@/components/header';
 import { Navbar } from '@/components/navbar';
+import { Suspense } from 'react';
 
 export default function MainLayout({ children }) {
   return (
     <>
-      <Header></Header>
+      <Suspense fallback={<p>loading...</p>}>
+        <section className="my-12">
+          <Header></Header>
+        </section>
+      </Suspense>
       <Navbar></Navbar>
       <main>{children}</main>
     </>
