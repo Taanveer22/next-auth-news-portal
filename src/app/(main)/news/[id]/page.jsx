@@ -1,3 +1,3 @@
-export default function NewsDetailsPage() {
-  return <>NewsDetailsPage</>;
+export default function NewsIdPage() {
+  return <>news id</>;
 }
