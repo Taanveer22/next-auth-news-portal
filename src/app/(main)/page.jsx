@@ -10,14 +10,14 @@ export default async function Home() {
   // console.log(data.data.news_category);
 
   return (
-    <div className="grid grid-cols-12 gap-4">
-      <div className="col-span-3">
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <div className="col-span-1 lg:col-span-3">
         <LeftHome allCategoriesData={allCategoriesData} activeId={'2'}></LeftHome>
       </div>
-      <div className="bg-green-500 col-span-6">
+      <div className="bg-green-500 col-span-1 lg:col-span-6">
         <CenterHome></CenterHome>
       </div>
-      <div className="bg-green-500 col-span-3">
+      <div className="col-span-1 lg:col-span-3">
         <RightHome></RightHome>
       </div>
     </div>
