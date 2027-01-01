@@ -4,6 +4,18 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Suspense } from 'react';
 
+export async function generateMetadata({ params }) {
+  const { id } = await params;
+  // console.log(params);
+  // console.log(id);
+  const news = await getNewsDetailsById(id);
+  // console.log(news);
+  return {
+    title: news.title,
+    description: news.details,
+  };
+}
+
 async function NewsIdPageContent({ params }) {
   const { id } = await params;
   // console.log(id);
