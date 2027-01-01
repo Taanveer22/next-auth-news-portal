@@ -1,5 +1,6 @@
 'use client';
-import { Button, Link } from '@heroui/react';
+import { Navlink } from '@/components/navlink';
+import { Button } from '@heroui/react';
 import { useState } from 'react';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { IoClose } from 'react-icons/io5';
@@ -10,13 +11,13 @@ export const Navbar = () => {
   const links = (
     <>
       <li>
-        <Link href="/">Home</Link>
+        <Navlink href="/">Home</Navlink>
       </li>
       <li>
-        <Link href="/about">About</Link>
+        <Navlink href="/about">About</Navlink>
       </li>
       <li>
-        <Link href="/career">Career</Link>
+        <Navlink href="/career">Career</Navlink>
       </li>
     </>
   );
