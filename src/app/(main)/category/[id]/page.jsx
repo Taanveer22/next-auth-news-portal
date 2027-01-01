@@ -34,7 +34,7 @@ async function CategoryIdPageContent({ params }) {
 export default function CategoryIdPage({ params }) {
   return (
     <>
-      <Suspense fallback={<p>category page loading...</p>}>
+      <Suspense fallback={<p>news category data loading...</p>}>
         <CategoryIdPageContent params={params}></CategoryIdPageContent>
       </Suspense>
     </>

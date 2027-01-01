@@ -3,8 +3,8 @@ import Link from 'next/link';
 export default function NotFound() {
   return (
     <div className="flex justify-center items-center min-h-screen">
-      <div>
-        <h2>Not Found</h2>
+      <div className="text-red-500">
+        <h2>Global Not Found</h2>
         <p>Could not find requested resource</p>
         <Link href="/">Return Home</Link>
       </div>
