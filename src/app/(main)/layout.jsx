@@ -6,11 +6,15 @@ export default function MainLayout({ children }) {
   return (
     <>
       <Suspense fallback={<p>loading...</p>}>
-        <section className="my-12">
+        <section className="mb-12">
           <Header></Header>
         </section>
       </Suspense>
-      <Navbar></Navbar>
+
+      <section className="mb-12">
+        <Navbar></Navbar>
+      </section>
+
       <main>{children}</main>
     </>
   );
