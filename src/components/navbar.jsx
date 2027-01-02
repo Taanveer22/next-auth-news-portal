@@ -1,6 +1,7 @@
 'use client';
 import { Navlink } from '@/components/navlink';
 import { Button } from '@heroui/react';
+import Link from 'next/link';
 import { useState } from 'react';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { IoClose } from 'react-icons/io5';
@@ -46,10 +47,17 @@ export const Navbar = () => {
           </ul>
 
           {/* right: login */}
-          <div className="col-start-3 flex justify-end">
-            <Button size="sm" variant="primary">
-              login
-            </Button>
+          <div className="col-start-3 flex gap-3 justify-end">
+            <Link href="/login">
+              <Button size="sm" variant="primary">
+                login
+              </Button>
+            </Link>
+            <Link href="/signup">
+              <Button size="sm" variant="primary">
+                signup
+              </Button>
+            </Link>
           </div>
         </header>
         {isMenuOpen && (
